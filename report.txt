@@ -1,0 +1,17 @@
+WEEKLY PERFORMANCE REPORT (Week 8)
+Section: LEVEL
+----------------------------------
+Player:                               Alex
+Age:                                    21
+Total training:                          5
+Avg training:                      1.66667
+Avg sleep:                               3
+Level:                             Amateur
+Readiness:                        -3.33333
+Advice:               Build base: 3 sessions + 8h sleep.
+
+Session details:
+Session   Hours          
+1         2              
+2         1              
+3         2              
